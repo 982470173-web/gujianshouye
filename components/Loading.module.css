@@ -1,0 +1,60 @@
+﻿.fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(245, 241, 233, 0.8); /* 宣纸白半透明 */
+    backdrop-filter: blur(4px);
+    z-index: 50;
+}
+
+.container {
+    display: flex;
+    gap: 4px;
+}
+
+.piece {
+    width: 12px;
+    height: 40px;
+    background-color: #8D8D8D; /* 改为青砖灰 */
+    border-radius: 2px;
+    animation: mortiseTenon 3s infinite ease-in-out;
+}
+
+    .piece:nth-child(1) {
+        animation-delay: 0s;
+    }
+
+    .piece:nth-child(2) {
+        animation-delay: 0.2s;
+    }
+
+    .piece:nth-child(3) {
+        animation-delay: 0.4s;
+    }
+
+@keyframes mortiseTenon {
+    0%, 100% {
+        transform: rotate(0deg) scaleY(1);
+        opacity: 0.3;
+    }
+
+    25% {
+        transform: rotate(15deg) scaleY(1.2);
+        opacity: 1;
+    }
+
+    50% {
+        transform: rotate(0deg) scaleY(1);
+        opacity: 0.6;
+    }
+
+    75% {
+        transform: rotate(-15deg) scaleY(0.8);
+        opacity: 1;
+    }
+}
